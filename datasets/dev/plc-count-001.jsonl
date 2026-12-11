@@ -1,0 +1,4 @@
+{"id":"held","done":[0,1,1,0,1],"reset":[0,0,0,0,0],"expected":[0,1,1,1,2]}
+{"id":"reset-held","done":[0,1,1,1,0,1],"reset":[0,0,1,0,0,0],"expected":[0,1,0,0,0,1]}
+{"id":"startup-held","done":[1,1,0,1],"reset":[0,0,0,0],"expected":[0,0,0,1]}
+{"id":"reset-wins","done":[0,1,0,1],"reset":[0,1,0,0],"expected":[0,0,0,1]}
