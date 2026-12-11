@@ -1,0 +1,156 @@
+$ python3 eval/run_eval.py
+{
+  "mode": "python_trace_self_test",
+  "python": "3.12.16",
+  "st_executed": false,
+  "reference": [
+    {
+      "id": "held",
+      "actual": [
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "expected": [
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "matches": true
+    },
+    {
+      "id": "reset-held",
+      "actual": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "matches": true
+    },
+    {
+      "id": "startup-held",
+      "actual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "matches": true
+    },
+    {
+      "id": "reset-wins",
+      "actual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "matches": true
+    }
+  ],
+  "negative_controls": [
+    {
+      "mutant": "level",
+      "id": "held",
+      "actual": [
+        0,
+        1,
+        2,
+        2,
+        3
+      ],
+      "expected": [
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "rejected": true
+    },
+    {
+      "mutant": "reset_forgets",
+      "id": "reset-held",
+      "actual": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "expected": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "rejected": true
+    },
+    {
+      "mutant": "cold_edge",
+      "id": "startup-held",
+      "actual": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "rejected": true
+    },
+    {
+      "mutant": "count_before_reset",
+      "id": "reset-wins",
+      "actual": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "expected": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "rejected": true
+    }
+  ],
+  "ok": true
+}
+exit=0
